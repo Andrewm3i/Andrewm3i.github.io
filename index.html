@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Mei – Engineering Portfolio</title>
+<meta name="description" content="Engineering portfolio of Andy Mei, Computer Engineering student at UMass Boston: hardware, embedded and 3D-printed design projects.">
+<meta property="og:title" content="Andy Mei – Engineering Portfolio">
+<meta property="og:description" content="Hardware, embedded and 3D-printed design projects by Andy Mei.">
+<meta property="og:image" content="images/mouse-top.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B1A33}
+a{color:#F5C518}a:hover{color:#FFE27A}
+@media (max-width: 760px){
+  .grid2{grid-template-columns:1fr !important}
+  .photos{grid-template-columns:repeat(2,1fr) !important}
+  .hero h1{font-size:44px !important}
+}
+</style>
+<style>
+html{scroll-behavior:smooth}
+.intro>*{opacity:0;transform:translateY(16px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards}
+.intro>*:nth-child(2){animation-delay:.08s}.intro>*:nth-child(3){animation-delay:.16s}.intro>*:nth-child(4){animation-delay:.24s}
+@keyframes rise{to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal .photos img{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in .photos img{opacity:1;transform:none}
+.reveal.in .photos img:nth-child(2){transition-delay:.08s}.reveal.in .photos img:nth-child(3){transition-delay:.16s}
+.reveal.in .photos img:nth-child(4){transition-delay:.24s}.reveal.in .photos img:nth-child(5){transition-delay:.32s}.reveal.in .photos img:nth-child(6){transition-delay:.4s}
+main img{cursor:zoom-in;object-fit:cover;transition:transform .35s ease,box-shadow .35s ease,opacity .6s ease}
+main img:hover{transform:translateY(-4px) scale(1.015);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+#lb{position:fixed;inset:0;background:rgba(5,12,25,.92);display:flex;align-items:center;justify-content:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:10;cursor:zoom-out}
+#lb.open{opacity:1;pointer-events:auto}
+#lb img{max-width:100%;max-height:100%;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+@media (prefers-reduced-motion: reduce){.intro>*,.reveal,.reveal .photos img{opacity:1!important;transform:none!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div style="font-family: Inter, Arial, sans-serif; color: #EAF0FA; background: #0B1A33; min-height: 100vh">
+<div style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 96px; box-sizing: border-box; display: flex; flex-direction: column; gap: 88px">
+
+<header class="hero intro" style="display: flex; flex-direction: column; gap: 20px; border-bottom: 2px solid #F5C518; padding-bottom: 48px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: #F5C518">Engineering Portfolio</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 72px; font-weight: 700; line-height: 1">Andy Mei</h1>
+<p style="margin: 0; font-size: 22px; line-height: 1.45; max-width: 760px; color: #B8C6DC">Computer Engineering student at UMass Boston (B.S. expected May 2029).</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 16px; color: #B8C6DC">
+<span>South Boston, MA</span>
+<a href="mailto:andymei0704@gmail.com">andymei0704@gmail.com</a>
+<a href="https://www.linkedin.com/in/andy-mei-3135b0330/">linkedin.com/in/andy-mei-3135b0330</a>
+<span>781-475-9299</span>
+</div>
+</header>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #F5C518">01 · SOLO PROJECT · IN PROGRESS</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 44px; font-weight: 600; line-height: 1.1">DIY Cooling-Fan Gaming Mouse</h2>
+<p style="margin: 0; font-size: 18px; color: #B8C6DC">Logitech G203 internals · 5V 40 mm fan · Fusion 360 · Bambu Lab A1 mini · Fall 2026</p>
+</div>
+<div class="grid2" style="display: grid; grid-template-columns: 5fr 6fr; gap: 40px; align-items: start">
+<img loading="lazy" src="images/mouse-top.jpg" alt="Finished red 3D-printed mouse from above, a ribbed fan grille over the 40 mm fan with the G203 board and scroll wheel visible" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">A wired gaming mouse with a built-in fan that cools your palm. I took apart a Logitech G203 and am moving its circuit board into a larger custom shell I designed and printed, with a 40 mm 5V fan and an on/off switch. The shell has a tapered side profile and an open rear underside for air intake.</p>
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">Progress so far</h3>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.6; color: #D5DEEC; display: flex; flex-direction: column; gap: 6px">
+<li>Printed a custom base frame with screw posts that holds the G203's board, click switches and scroll wheel.</li>
+<li>Iterated the fan cover from a separate domed grille to a ribbed top shell with the 40 mm fan mounted underneath.</li>
+<li>Tested the fan and on/off switch circuit on a breadboard before wiring it into the mouse.</li>
+<li>Upsized from a 25 mm to a 40 mm fan for stronger airflow.</li>
+</ul>
+<h3 style="margin: 8px 0 0; font-size: 18px; font-weight: 600">Next steps</h3>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.6; color: #D5DEEC; display: flex; flex-direction: column; gap: 6px">
+<li>Shrink the housing so it handles more like a normal gaming mouse.</li>
+<li>Add glass skates to the bottom for a smoother, more consistent glide.</li>
+<li>Possibly move to a smaller custom design built around an off-the-shelf wireless mouse board, dropping the RGB lighting to save space and cut power consumption.</li>
+</ul>
+</div>
+</div>
+<img loading="lazy" src="images/mouse-cutaway.jpg" alt="Side cutaway of the printed frame holding the G203 board and click switch" style="width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; display: block">
+<div class="photos" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px">
+<img loading="lazy" src="images/mouse-profile.jpg" alt="Side profile of the shell showing the tapered tail" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<img loading="lazy" src="images/mouse-compare.jpg" alt="The custom mouse lit up next to a Razer mouse for size comparison" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<img loading="lazy" src="images/mouse-prototype.jpg" alt="Earlier build with the fan circuit on a breadboard and the first domed grille" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<img loading="lazy" src="images/mouse-frame.jpg" alt="Close-up of the printed base frame with screw posts and sensor opening" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+</div>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #F5C518">02 · TEAM PROJECT</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 44px; font-weight: 600; line-height: 1.1">Tethered Marine ROV</h2>
+<p style="margin: 0; font-size: 18px; color: #B8C6DC">C++ · VEX Robotics · Autodesk Fusion 360 · Fall 2024- Spring 2025</p>
+</div>
+<div class="grid2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">What it is</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">An underwater remotely operated vehicle my friends and I built from VEX robotics parts and custom motors. A surface operator drives it with joysticks through a tether that carries both control signals and power.</p>
+<h3 style="margin: 8px 0 0; font-size: 18px; font-weight: 600">My role</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">Physical design and integration: designing the chassis in Fusion 360 and wiring the thrusters and tether to the VEX controller.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">What I did</h3>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.6; color: #D5DEEC; display: flex; flex-direction: column; gap: 6px">
+<li>Balanced the ballast to reach neutral buoyancy for stable multi-axis pool testing.</li>
+<li>Programmed C++ motor control for multi-thruster propulsion and directional maneuvering.</li>
+<li>Tested tether seals, waterproofing and electrical insulation to keep the electronics dry during pool tests.</li>
+</ul>
+<h3 style="margin: 8px 0 0; font-size: 18px; font-weight: 600">Problem → fix</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">The thrusters didn't put out equal thrust, and we needed variable thrust levels from our joystick controllers. We spent a lot of time tuning the motor control until the thrusters matched and the thrust scaled with how far the joystick was pushed.</p>
+</div>
+</div>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #F5C518">03 · TEAM PROJECT</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 44px; font-weight: 600; line-height: 1.1">Handheld Two-Player Pong Console</h2>
+<p style="margin: 0; font-size: 18px; color: #B8C6DC">Arduino · C/C++ · Fusion 360 · Fall 2024</p>
+</div>
+<img loading="lazy" src="images/pong-top.jpg" alt="Finished Pong console: white 3D-printed enclosure with two thumb joysticks and a small OLED screen between them" style="width: 100%; height: auto; aspect-ratio: 4 / 3; border-radius: 12px; display: block">
+<div class="grid2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">What it is</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">A USB-powered handheld console that runs Pong for two players on a small OLED screen, each player using an analog joystick. Built with friends, housed in a 3D-printed case with an interlocking lid and a cutout for the Arduino's USB port.</p>
+<h3 style="margin: 8px 0 0; font-size: 18px; font-weight: 600">My role</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">Soldering, enclosure design in Fusion 360, and final assembly.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 18px; font-weight: 600">What I did</h3>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.6; color: #D5DEEC; display: flex; flex-direction: column; gap: 6px">
+<li>Mapped two analog joysticks through the Arduino's ADC inputs to real-time paddle movement.</li>
+<li>Checked pull-up resistors, input debouncing and supply voltage with a multimeter.</li>
+<li>Designed and assembled the enclosure around the electronics.</li>
+</ul>
+<h3 style="margin: 8px 0 0; font-size: 18px; font-weight: 600">Problem → fix</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">A full case takes a long time to print, so we printed a quick open-frame prototype first, then printed the final closed case with rounded corners and an interlocking lid.</p>
+</div>
+</div>
+<div class="photos" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px">
+<img loading="lazy" src="images/pong-angle.jpg" alt="Console from an angle, showing the interlocking lid joint" style="width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 12px; display: block">
+<img loading="lazy" src="images/pong-back.jpg" alt="Back of the console with the cutout exposing the Arduino's USB-B port" style="width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 12px; display: block">
+<img loading="lazy" src="images/pong-solder.jpg" alt="Joystick module soldered to wires and hot-glued in place inside the case" style="width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 12px; display: block">
+<img loading="lazy" src="images/pong-breadboard.jpg" alt="Breadboard prototype: Arduino Uno wired to two joystick modules and a piezo buzzer" style="width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 12px; display: block">
+<img loading="lazy" src="images/pong-case-v1.jpg" alt="First version of the case, with an open-frame base under the lid" style="width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 12px; display: block">
+<img loading="lazy" src="images/pong-inside.jpg" alt="Inside the lid during assembly, with joystick and display wiring routed through printed mounts" style="width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 12px; display: block">
+</div>
+</section>
+
+<section class="reveal" style="display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 2px; color: #F5C518">04 · SOLO PROJECT</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 44px; font-weight: 600; line-height: 1.1">Parametric Storage Enclosures</h2>
+<p style="margin: 0; font-size: 18px; color: #B8C6DC">Autodesk Fusion 360 · FDM 3D printing (Bambu Lab A1 mini) · 2025 - Present<br></p>
+</div>
+<div class="grid2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start">
+<img loading="lazy" src="images/box-bike.jpg" alt="Lime-green 3D-printed storage box zip-tied to a bike's seat tube, lid closed" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">Two hinged storage boxes I designed from scratch in Fusion 360 and printed myself: a frame box that zip-ties to my bike's seat tube, and a flat tackle box with five divider slots for fishing lures.</p>
+<ul style="margin: 0; padding-left: 20px; font-size: 17px; line-height: 1.6; color: #D5DEEC; display: flex; flex-direction: column; gap: 6px">
+<li>Hinges use cut lengths of filament as hinge pins.</li>
+<li>Snap-fit latches and interlocking dividers held to ±0.2 mm.</li>
+<li>Tuned infill, wall count and temperature for layer adhesion and impact strength.</li>
+<li>Checked fit with digital calipers and tested the latches with repeated open/close cycles.</li>
+</ul>
+<h3 style="margin: 8px 0 0; font-size: 18px; font-weight: 600">Problem → fix</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #D5DEEC">Early renditions were too thin and the PLA was too flexible for the cover leading to warping when peeling off of build plate.</p>
+</div>
+</div>
+<div class="photos" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px">
+<img loading="lazy" src="images/box-bike-open.jpg" alt="Bike frame box with the lid flipped open" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<img loading="lazy" src="images/box-cad.jpg" alt="Fusion 360 assembly of the tackle box: lid and five-slot divider tray" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<img loading="lazy" src="images/box-tackle-open.jpg" alt="Printed tackle box opened, showing five slots with curved dividers" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+<img loading="lazy" src="images/box-tackle-bin.jpg" alt="Tackle box packed in a fishing gear bin" style="width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; display: block">
+</div>
+</section>
+
+<section class="reveal grid2" style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; border-top: 2px solid #F5C518; padding-top: 48px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 30px; font-weight: 600">Skills</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D5DEEC"><b>Hardware:</b> Arduino, VEX; PWM/DC motor control; ADC inputs; soldering, breadboarding</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D5DEEC"><b>Lab:</b> oscilloscope, digital multimeter, calipers</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D5DEEC"><b>Design:</b> Autodesk Fusion 360, FDM 3D printing</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D5DEEC"><b>Code:</b> C, C++, Python, Bash</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Arial, sans-serif; font-size: 30px; font-weight: 600">Also</h2>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D5DEEC"><b>PMC Mobile Detailing:</b> co-founded and ran a mobile car detailing business across Greater Boston (Jan 2025–Feb 2026). $15.3K in revenue from 53 clients at about $290 per job, with a 5.0-star rating across 32 reviews. Handled scheduling and invoicing through Wix, plus bookkeeping, inventory and taxes.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #D5DEEC"><b>Languages:</b> English, Mandarin, Cantonese, Toishanese</p>
+</div>
+</section>
+
+</div>
+</div>
+</main>
+<div id="lb" aria-hidden="true"><img alt=""></div>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('main img').forEach(im=>im.addEventListener('click',()=>{li.src=im.src;li.alt=im.alt;lb.classList.add('open')}));
+lb.addEventListener('click',()=>lb.classList.remove('open'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+</script>
+</body>
+</html>
